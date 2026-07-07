@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "organization": "webpro (Lars Kappert)",
+  "date": "2025",
+  "abstract": "Categorized overview of programming principles and design patterns, structured for AI agents and LLMs. Contains 31 principles across 4 categories, ordered by impact. Each principle includes definition, rationale, application guidance, and references. Originally sourced from https://github.com/webpro/programming-principles.",
+  "source": "https://github.com/webpro/programming-principles",
+  "references": [
+    "https://en.wikipedia.org/wiki/KISS_principle",
+    "https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it",
+    "https://en.wikipedia.org/wiki/Don%27t_repeat_yourself",
+    "https://en.wikipedia.org/wiki/SOLID",
+    "https://connascence.io",
+    "https://en.wikipedia.org/wiki/Law_of_Demeter",
+    "https://en.wikipedia.org/wiki/Separation_of_concerns"
+  ]
+}
